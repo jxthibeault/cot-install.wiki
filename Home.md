@@ -1,1 +1,3 @@
-Welcome to the cot-install wiki!
+### Introduction
+
+### How to Use This Documentation
