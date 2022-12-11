@@ -1,2 +1,0 @@
-## COT Install Dashboard Documentation
-
